@@ -23,7 +23,7 @@ A Spring Boot backend application designed to manage coffee brewing processes, r
 
 ## Tech Stack
 
-- **Java 17 / 23**
+- **Java 25**
 - **Spring Boot** (Web, Data JPA, Validation)
 - **Jakarta EE** imports
 - **Spring Data JPA (Hibernate)**
